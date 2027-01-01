@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#2A200C</color>
+    <color name="accent">#B07B1F</color>
+    <color name="text">#F3EBDD</color>
+    <color name="ic_launcher_background">#2A200C</color>
+    <style name="Theme.MyTunes" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

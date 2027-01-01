@@ -1,0 +1,1 @@
+{"name":"@mytunes/shared","private":true,"type":"module","exports":"./src/index.tsx","dependencies":{"@tauri-apps/api":"2.13.0","music-metadata":"13.11.0","react":"19.3.1","react-dom":"19.3.1"}}

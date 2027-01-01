@@ -1,0 +1,4 @@
+<network-security-config>
+    <!-- LAN-синхронизация идёт по HTTP на локальный IP -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

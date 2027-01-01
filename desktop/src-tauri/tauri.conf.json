@@ -1,0 +1,4 @@
+{"productName":"MyTunes","version":"0.1.5","identifier":"app.mytunes.desktop",
+"build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+"app":{"windows":[{"title":"MyTunes","dragDropEnabled":false,"width":1200,"height":760,"minWidth":900,"minHeight":600,"backgroundColor":"#2A200C"}],"security":{"assetProtocol":{"enable":true,"scope":[]},"csp":"default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://coverartarchive.org https://archive.org https://*.archive.org data: blob: asset: http://asset.localhost; media-src 'self' blob: asset: http://asset.localhost; connect-src 'self' ipc: http://ipc.localhost https://musicbrainz.org https://coverartarchive.org https://archive.org https://*.archive.org"}},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/32x32.png","icons/128x128.png","icons/128x128@2x.png","icons/icon.ico"]}}
